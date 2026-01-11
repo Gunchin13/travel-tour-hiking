@@ -1,0 +1,31 @@
+@import "tailwindcss";
+.hiking-slider {
+  background-image: url(../public/assets/images/hiking-slider.jpg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  object-fit: cover;
+}
+.features-section {
+  background-image: url(../src/assets/images/bgmountain.jpg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  object-fit: cover;
+}
+.left-about-content h3::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 5px;
+  width: 30%;
+  background-color: rgb(255 160 25);
+}
+.tour-carousel {
+  background-image: url(../src/assets/images/tour-item-bg.jpg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  object-fit: cover;
+}
